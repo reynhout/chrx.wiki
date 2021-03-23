@@ -1,2 +1,2 @@
-Welcome to the chrx wiki!
-I'll put some more advanced tutorials and common errors in here soon -- almgwillow
+Welcome to the chrx community wiki!
+We'll put some common errors and install scenarios in the sidebar! Feel free to edit!
